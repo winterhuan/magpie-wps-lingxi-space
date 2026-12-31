@@ -1,0 +1,31 @@
+{
+  "name": "magpie-wps-lingxi-space",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "./index.mjs",
+  "license": "MIT",
+  "dependencies": {
+    "@kevinfx/magpie-wps-lingxi": "0.3.7"
+  },
+  "magpie": {
+    "name": "WPS 灵犀",
+    "summary": {
+      "zh": "WPS 灵犀云端 Cookie 登录适配。"
+    }
+  },
+  "scripts": {
+    "test": "node --test tests/cloud-login.test.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/winterhuan/magpie-wps-lingxi-space.git"
+  },
+  "files": [
+    "index.mjs",
+    "README.md",
+    "LICENSE"
+  ]
+}
