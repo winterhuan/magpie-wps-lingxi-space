@@ -10,7 +10,7 @@ function adaptPlugin(plugin) {
 }
 
 export async function WPSLingxiSpacePlugin(context = {}, options = {}) {
-  const { WPSLingxiAuthPlugin } = await import("@kevinfx/magpie-wps-lingxi");
+  const { WPSLingxiAuthPlugin } = await import("./vendor/index.mjs");
   return adaptPlugin(await WPSLingxiAuthPlugin(context, options));
 }
 

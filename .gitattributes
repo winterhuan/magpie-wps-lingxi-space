@@ -1,0 +1,2 @@
+# Preserve upstream package bytes and original formatting.
+vendor/** -text -whitespace

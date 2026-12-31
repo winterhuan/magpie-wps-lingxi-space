@@ -1,0 +1,16 @@
+{
+  "package": "@kevinfx/magpie-wps-lingxi",
+  "version": "0.3.7",
+  "origin": "https://registry.npmjs.org/@kevinfx/magpie-wps-lingxi/-/magpie-wps-lingxi-0.3.7.tgz",
+  "repository": "https://github.com/KevinFX-code/magpie-wps-lingxi",
+  "integrity": "sha512-OdOqT6KWeJuQKbX288a2HzcdDA5kGITNeRIl0+FvGr3f4TW7C7eE8N/rgIViA5NlkWXZbpXDMIWXhDkvIUhyGQ==",
+  "files": {
+    "LICENSE": "5ca2920d4f56954100c8f365461aba7b6c6154da49734f7b2703d9275ad49d11",
+    "package.json": "7d86c75fe103fedc4a3e12b126bcd213f788b76665e5860102c3409f40a7bfdd",
+    "registry-entry.json": "bd93ce5559e3fac453ec5694df0311174ac30608eb95ea9b486c02fd835ac103",
+    "CHANGELOG.md": "81fe70e450ac7bdc1ac98f4dc2b1ba4f7984122d1308e133790e5420129d6319",
+    "README.md": "fa3e1cbe113a334dc6b9ce4430df42d582e2746ad434c0e5ab23e5c755ab761e",
+    "index.mjs": "3511ae6cc85d1fc4f71ea676a4fe0c7cb58912c9b81c6a1d7ef049cb73096fed",
+    "icon.png": "5e59eb231012f80de70f2bc7102f64c61337675a2d21fc71974cca0b367929f5"
+  }
+}
